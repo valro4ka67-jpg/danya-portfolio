@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#082122" />
+    <title>DANYA — Ведущий / Арт-директор</title>
+    <meta name="description" content="Даня — ведущий и арт-директор. Свадьбы, корпоративы, юбилеи и интерактивные программы. Фото, видео, опыт и контакты для связи." />
+    <link rel="canonical" href="https://valro4ka67-jpg.github.io/danya-portfolio/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="Даня — ведущий и арт-директор" />
+    <meta property="og:description" content="Концепция, сцена и организация событий. Портфолио, видео и контакты Дани." />
+    <meta property="og:url" content="https://valro4ka67-jpg.github.io/danya-portfolio/" />
+    <meta property="og:image" content="https://valro4ka67-jpg.github.io/danya-portfolio/share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="750" />
+    <meta property="og:image:alt" content="Даня с микрофоном на обложке портфолио" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" as="image" fetchpriority="high"
+      imagesrcset="./media/portraits/hero-640.webp 640w, ./media/portraits/hero.webp 1269w"
+      imagesizes="(max-width: 700px) 128vw, 96vw" />
+    <link rel="icon" href="./art/crown.svg" type="image/svg+xml" />
+    <script type="module" crossorigin src="./assets/index-BWyckgCu.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Dc8fzSug.css">
+  </head>
+  <body>
+    <script>
+      // Начинаем загрузку шрифтов обложки из CSS до отрисовки страницы.
+      Promise.allSettled([
+        document.fonts.load('700 1em Oswald', 'Ведущий /'),
+        document.fonts.load('400 1em Script', 'Даня'),
+        document.fonts.load('800 1em Manrope', 'DANYA Опыт'),
+      ])
+    </script>
+    <div id="app"></div>
+    <noscript>
+      <p>Даня — ведущий и арт-директор. Для просмотра портфолио включите JavaScript.</p>
+      <a href="tel:+79877867552">8 (987) 786-75-52</a> · <a href="https://t.me/dan2054">Telegram</a>
+    </noscript>
+    <dialog id="viewer" aria-label="Просмотр медиа">
+      <button class="close" type="button" aria-label="Закрыть"></button>
+      <div class="screen"></div>
+    </dialog>
+    <dialog id="brief" aria-labelledby="brief-title">
+      <button class="close" type="button" aria-label="Закрыть анкету"></button>
+      <form method="dialog">
+        <h3 id="brief-title">Обсудить событие</h3>
+        <label>Какое событие?
+          <input name="Событие" placeholder="Например, свадьба" required pattern=".*\S.*" maxlength="80" />
+        </label>
+        <label>Где и когда?
+          <input name="Место и дата" placeholder="Город и примерная дата" maxlength="120" />
+        </label>
+        <label>Пожелания
+          <textarea name="Пожелания" rows="3" maxlength="300" placeholder="Сколько будет гостей, что задумали"></textarea>
+        </label>
+        <p>Откроется чат с Даней в Telegram. Проверьте текст и нажмите «Отправить» в чате.</p>
+        <button type="submit">Перейти в Telegram</button>
+      </form>
+    </dialog>
+  </body>
+</html>
